@@ -11,11 +11,15 @@ Native Linux audio enhancer and parametric equalizer built on PipeWire and Rust.
 ![Rust](https://img.shields.io/badge/Rust-1.88%2B-191C24?style=flat-square&logo=rust&logoColor=white)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
 
-[Download](#download) · [Features](#features) · [Requirements](#requirements) · [Build and run](#build-and-run) · [Usage](#usage) · [Shortcuts](#keyboard-shortcuts)
+[Download](#download) · [Features](#features) · [Screenshots](#screenshots) · [Requirements](#requirements) · [Build and run](#build-and-run) · [Usage](#usage) · [Shortcuts](#keyboard-shortcuts)
 
 </div>
 
 RustFx creates a virtual PipeWire sink (`RustFx`), processes system audio in real time through a zero-allocation DSP pipeline, and forwards the stereo output to your chosen physical audio device.
+
+<div align="center">
+  <img src="assets/screenshots/audio.jpg" alt="RustFx Audio page with live spectrum analyzer and parametric equalizer" width="840">
+</div>
 
 ## Features
 
@@ -25,6 +29,21 @@ RustFx creates a virtual PipeWire sink (`RustFx`), processes system audio in rea
 - Live spectrum analyzer: real-time 10-band visualizer with a 30 or 60 FPS cap that pauses automatically when audio is idle.
 - Presets and AutoEq: 15 built-in presets, custom user presets, A/B comparison, per-device automatic switching, JSON import/export, and AutoEq (`GraphicEQ` and `ParametricEQ`) import.
 - Desktop integration: native Wayland and X11 app with Dark, Light, and System themes, a `Ctrl+K` command palette, and system tray support with close-to-tray.
+
+## Screenshots
+
+| Presets | Devices |
+| :---: | :---: |
+| <img src="assets/screenshots/presets-page.jpg" alt="RustFx Presets page" width="420"> | <img src="assets/screenshots/devices.jpg" alt="RustFx Devices page" width="420"> |
+
+| Quick preset switcher | Expanded sidebar |
+| :---: | :---: |
+| <img src="assets/screenshots/presets.jpg" alt="RustFx quick preset selector" width="420"> | <img src="assets/screenshots/audio-sidebar.jpg" alt="RustFx Audio page with expanded sidebar" width="420"> |
+
+<div align="center">
+  <p><strong>Settings</strong></p>
+  <img src="assets/screenshots/settings.jpg" alt="RustFx Settings page" width="520">
+</div>
 
 ## Download
 
