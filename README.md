@@ -36,13 +36,13 @@ RustFx creates a virtual PipeWire sink (`RustFx`), processes system audio in rea
 | :---: | :---: |
 | <img src="assets/screenshots/presets-page.jpg" alt="RustFx Presets page" width="420"> | <img src="assets/screenshots/devices.jpg" alt="RustFx Devices page" width="420"> |
 
-| Quick preset switcher | Expanded sidebar |
+| Quick preset switcher | Settings |
 | :---: | :---: |
-| <img src="assets/screenshots/presets.jpg" alt="RustFx quick preset selector" width="420"> | <img src="assets/screenshots/audio-sidebar.jpg" alt="RustFx Audio page with expanded sidebar" width="420"> |
+| <img src="assets/screenshots/presets.jpg" alt="RustFx quick preset selector" width="420"> | <img src="assets/screenshots/settings.jpg" alt="RustFx Settings page" width="420"> |
 
 <div align="center">
-  <p><strong>Settings</strong></p>
-  <img src="assets/screenshots/settings.jpg" alt="RustFx Settings page" width="520">
+  <p><strong>Expanded sidebar</strong></p>
+  <img src="assets/screenshots/audio-sidebar.jpg" alt="RustFx Audio page with expanded sidebar" width="520">
 </div>
 
 ## Download
