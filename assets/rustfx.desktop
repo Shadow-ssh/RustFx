@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=RustFx
+GenericName=Audio Enhancer
+Comment=Native Linux PipeWire Audio Enhancer & Equalizer
+Exec=rustfx
+Icon=rustfx
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+Keywords=audio;equalizer;dsp;pipewire;sound;
+StartupNotify=false
+StartupWMClass=rustfx

@@ -1,0 +1,17 @@
+# Build artifacts
+/target/
+/.cache/
+*.AppImage
+
+# Editor & OS files
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local tooling
+.agents/
+.serena/
+skills-lock.json

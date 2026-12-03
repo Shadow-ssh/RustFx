@@ -1,0 +1,31 @@
+[package]
+name = "rustfx"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "High-performance native Linux audio enhancer and parametric equalizer on PipeWire"
+license = "GPL-3.0-only"
+readme = "README.md"
+keywords = ["audio", "equalizer", "pipewire", "dsp", "linux"]
+categories = ["multimedia::audio", "gui"]
+
+[dependencies]
+iced = { version = "0.14", features = ["canvas", "svg", "linux-theme-detection", "x11", "wayland", "tokio"] }
+pipewire = { version = "0.10", features = ["v0_3_49"] }
+rtrb = "0.4"
+rustfft = "6.4"
+ksni = "0.3"
+tokio = { version = "1", features = ["rt", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+opt-level = 3
+panic = "abort"
